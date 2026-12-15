@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500;700;900&display=swap');
+
+/* 브라우저 기본 여백 제거 (이미지 위아래 틈 방지) */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    background: #f2f2f2;   /* PC에서 이미지 양옆 배경색 */
+}
+
+/* 이미지 묶음: 모바일에선 화면 꽉 차게, PC에선 가운데 정렬 */
+.wrap {
+    width: 100%;
+    max-width: 720px;      /* PC에서 너무 커지지 않게. 원하면 숫자 조절 */
+    margin: 0 auto;
+    background: #fff;
+}
+
+.step {
+    font-size: 0;          /* 줄바꿈 공백으로 생기는 틈 제거 */
+    line-height: 0;
+}
+
+/* 이미지: 폭에 맞춰 자동 축소, 사이 공간 없음 */
+.step img {
+    display: block;        /* 이미지 아래 생기는 틈 제거 */
+    width: 100%;
+    height: auto;
+    border: 0;
+}
+
+/* STEP 구분 타이틀 */
+.step_title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: clamp(6px, 1.6vw, 12px);
+    padding: clamp(28px, 7vw, 52px) 16px clamp(22px, 5.5vw, 40px);
+    background: #2b3038;   /* 초록 이미지와 확실히 구분되는 진한 차콜 */
+    color: #fff;
+    font-family: 'Noto Sans KR', sans-serif;
+    line-height: 1.2;
+    text-align: center;
+    word-break: keep-all;
+}
+
+.step_num {
+    display: inline-block;
+    padding: clamp(4px, 1vw, 7px) clamp(14px, 3.5vw, 24px);
+    border-radius: 999px;
+    background: #ffd54a;   /* 노란 배지 (이미지 속 노란 강조색과 어울림) */
+    color: #2b3038;
+    font-size: clamp(13px, 3.4vw, 20px);
+    font-weight: 900;
+    letter-spacing: 0.08em;
+}
+
+.step_name {
+    font-size: clamp(22px, 6.2vw, 40px);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+}
